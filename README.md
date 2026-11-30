@@ -14,13 +14,6 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6c421c39.gif" width="100%"/>
 
-## About me
-
-- 🧩 I enjoy turning ideas into practical software and clean, maintainable code.
-- 🔧 I build with **Java / Spring**, and I also explore **Rust** and **Python**.
-- 📚 I keep learning through open-source projects, systems practice, and coding fundamentals.
-- 📍 Based in China · open to interesting technical conversations.
-
 ## Tech stack
 
 <p>
