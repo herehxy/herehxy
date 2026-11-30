@@ -14,11 +14,6 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6c421c39.gif" width="100%"/>
 
-## Tech stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,maven,redis,mysql,python,rust,git,github" alt="Java, Spring, Maven, Redis, MySQL, Python, Rust, Git and GitHub" />
-</p>
 
 ## Featured projects
 
